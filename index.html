@@ -1,44 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AppStore VIP PRO - GitHub Pages</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Khám phá ứng dụng, trò chơi và công cụ hữu ích trong kho ứng dụng AppHub.">
+  <title>AppHub — Khám phá ứng dụng</title>
+  <link rel="stylesheet" href="css/custom.261126163517.css">
+  <script src="js/custom.261126163157.js" defer></script>
 </head>
-<body class="dark-vip">
-
-    <div class="glow-bg"></div>
-
-    <header class="header-vip">
-        <div class="header-container">
-            <div class="logo-vip">
-                <i class="fa-solid fa-crown crown-icon"></i>
-                <span class="logo-text">AppStore <span class="badge-pro">VIP PRO</span></span>
-            </div>
-            <div class="search-vip">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" id="searchInput" placeholder="Tìm kiếm ứng dụng, công cụ...">
-            </div>
-        </div>
-    </header>
-
-    <main class="main-content">
-        <section class="hero-vip">
-            <div class="hero-content">
-                <span class="hero-tag"><i class="fa-solid fa-fire"></i> GITHUB PAGES STATIC HOSTING</span>
-                <h2>KHO PHẦN MỀM THƯỢNG HẠNG</h2>
-                <p>Tải xuống ứng dụng an toàn và tốc độ cao trực tiếp từ GitHub.</p>
-            </div>
-        </section>
-
-        <section class="app-grid" id="appGrid">
-            <!-- Dữ liệu được load động bằng JavaScript -->
-        </section>
-    </main>
-
-    <div id="toastContainer" class="toast-container-vip"></div>
-    <script src="script.js"></script>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="AppHub trang chủ"><span class="brand-mark">A</span><span>app<span class="brand-light">hub</span></span></a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a class="nav-link active" href="./">Khám phá</a><a class="nav-link" href="subpage/">Ứng dụng</a><a class="nav-link" href="#categories">Danh mục</a>
+    </nav>
+    <label class="searchbox"><span class="search-icon" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Tìm ứng dụng và trò chơi" autocomplete="off" aria-label="Tìm ứng dụng"></label>
+    <a class="developer-link" href="/admin.html">Cổng nhà phát triển <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><span class="eyebrow"><span class="eyebrow-dot"></span> CỬA HÀNG ỨNG DỤNG</span><h1 id="hero-title">Điều hay ho<br>đang <span>chờ bạn.</span></h1><p>Khám phá những ứng dụng đáng tin cậy, công cụ hữu ích và trò chơi mới — tất cả ở một nơi.</p><a class="primary-button" href="#featured">Khám phá ngay <span aria-hidden="true">→</span></a><div class="hero-proof"><span class="proof-stars" aria-label="5 trên 5 sao">★★★★★</span><span>Tuyển chọn cho trải nghiệm tốt hơn</span></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-tile tile-main"><span class="tile-symbol">✦</span></div><div class="art-tile tile-small tile-one">◈</div><div class="art-tile tile-small tile-two">⌘</div><div class="art-tile tile-small tile-three">♫</div><div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div></div>
+    </section>
+    <section class="category-section" id="categories" aria-labelledby="category-title"><div class="section-heading compact-heading"><div><span class="section-kicker">TÌM THEO SỞ THÍCH</span><h2 id="category-title">Danh mục nổi bật</h2></div></div><div class="category-list" role="group" aria-label="Lọc theo danh mục"><button class="category-chip active" data-filter="all"><span>✦</span> Tất cả</button><button class="category-chip" data-filter="Android"><span>◉</span> Android</button><button class="category-chip" data-filter="Windows"><span>▣</span> Windows</button><button class="category-chip" data-filter="Tools"><span>⌘</span> Công cụ</button><button class="category-chip" data-filter="Games"><span>♧</span> Trò chơi</button></div></section>
+    <section class="catalog-section" id="featured" aria-labelledby="catalog-title"><div class="section-heading"><div><span class="section-kicker">ĐƯỢC CỘNG ĐỒNG YÊU THÍCH</span><h2 id="catalog-title">Ứng dụng dành cho bạn</h2></div><span class="catalog-count" id="catalogCount">Đang tải…</span></div><div class="app-grid" id="appGrid" aria-live="polite"><div class="loading-state">Đang tải danh sách ứng dụng…</div></div><p class="empty-state" id="emptyState" hidden>Không tìm thấy ứng dụng phù hợp. Hãy thử từ khóa khác.</p></section>
+    <section class="trust-banner"><div class="trust-icon">✓</div><div><h2>Khám phá an tâm</h2><p>Thông tin phiên bản và mô tả được hiển thị rõ ràng để bạn chọn đúng ứng dụng.</p></div><a href="privacy/">Tìm hiểu thêm <span aria-hidden="true">→</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="./"><span class="brand-mark">A</span><span>app<span class="brand-light">hub</span></span></a><p>Một nơi để tìm ứng dụng hữu ích mỗi ngày.</p><div class="footer-links"><a href="subpage/">Về AppHub</a><a href="legal-notice/">Thông tin pháp lý</a><a href="privacy/">Quyền riêng tư</a></div><small>© <span id="currentYear"></span> AppHub. Thiết kế độc lập, không liên kết với Microsoft hoặc Google.</small></footer>
+  <dialog class="app-dialog" id="appDialog" aria-labelledby="dialogTitle"><button class="dialog-close" id="dialogClose" aria-label="Đóng">×</button><div class="dialog-app-head"><div class="app-icon dialog-icon" id="dialogIcon">✦</div><div><span class="section-kicker" id="dialogCategory">ỨNG DỤNG</span><h2 id="dialogTitle">Ứng dụng</h2><p class="dialog-meta" id="dialogMeta"></p></div></div><p class="dialog-description" id="dialogDescription"></p><div class="dialog-release"><strong>Thông tin phát hành</strong><p id="dialogChangelog">Chưa có ghi chú phát hành.</p></div><a class="primary-button dialog-download" id="dialogDownload" href="#">Tải ứng dụng <span aria-hidden="true">↓</span></a><p class="download-note">Chỉ tải và cài đặt phần mềm từ nguồn bạn tin tưởng.</p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -1,0 +1,2 @@
+/* Font stack intentionally uses system fonts; no bundled font binaries are required. */
+:root { font-family: 'DM Sans', 'Open Sans', Roboto, Arial, sans-serif; }
